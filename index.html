@@ -1,0 +1,1135 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;CPAP Prior Authorization Auditor - 2026 WISeR Compliant&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1400px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 40px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metrics-grid {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 20px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 5px solid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-card.critical { border-left-color: #ef4444; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-card.warning { border-left-color: #f59e0b; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-card.success { border-left-color: #10b981; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-card.info { border-left-color: #3b82f6; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-value {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.metric-trend {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.panel {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 20px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.panel h2 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>textarea {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 300px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier New', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resize: vertical;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>textarea:focus {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #5568d3;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn:disabled {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: not-allowed;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #6b7280;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #4b5563;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result-section {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result-section.show {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: slideIn 0.5s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes slideIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>transform: translateY(20px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>transform: translateY(0);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-gauge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 30px auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.gauge-bg {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-display {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translate(-50%, -50%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-number {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-list {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fef2f2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 4px solid #ef4444;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-item.warning {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fffbeb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left-color: #f59e0b;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-item.success {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f0fdf4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left-color: #10b981;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-description {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.violation-impact {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #991b1b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 5px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-left: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge.critical {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fecaca;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #991b1b;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge.high {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fed7aa;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #9a3412;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge.moderate {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fef08a;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #854d0e;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge.low {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #d9f99d;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #365314;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge.minimal {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #bbf7d0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #166534;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.query-form {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f9fafb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>white-space: pre-wrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier New', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-height: 400px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-y: auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tabs {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 3px solid transparent;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom-color: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-content.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.loading {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.spinner {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 4px solid #f3f4f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-top: 4px solid #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: spin 1s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes spin {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { transform: rotate(0deg); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { transform: rotate(360deg); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.summary-section {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f0fdf4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 4px solid #10b981;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.summary-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #166534;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.summary-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 8px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid #d1fae5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.summary-item:last-child {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.summary-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.summary-value {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 1024px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.main-content {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 640px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.metric-value {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.metrics-grid {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1&gt;🫁 CPAP Prior Authorization Auditor&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;2026 WISeR-Compliant • Medicare LCD L33718 &amp; L33800 • Real-time Compliance Checking&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Metrics Dashboard --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="metrics-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="metric-card critical"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-label"&gt;Revenue at Risk&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-value" id="revenue-at-risk"&gt;$0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-trend" id="violations-count"&gt;0 violations detected&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="metric-card warning"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-label"&gt;Avg Denial Risk&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-value" id="avg-denial"&gt;0%&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-trend"&gt;Across all audits&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="metric-card success"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-label"&gt;Audits Processed&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-value" id="total-audits"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-trend"&gt;This session&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="metric-card info"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-label"&gt;Avg Claim Strength&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-value" id="avg-score"&gt;—&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="metric-trend"&gt;Out of 100&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Main Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="main-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Upload Panel --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2&gt;📤 Upload Physician Notes&lt;/h2&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="tabs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button class="tab active" onclick="switchTab('paste')"&gt;Paste Text&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button class="tab" onclick="switchTab('sample')"&gt;Load Sample&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="paste-tab" class="tab-content active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;textarea id="physician-notes" placeholder="Paste physician notes here...</p>
+<p class="p2"><br></p>
+<p class="p1">Example:</p>
+<p class="p1">Patient: John Smith</p>
+<p class="p1">Date of Service: 01/15/2026</p>
+<p class="p1">NPI: 1234567890</p>
+<p class="p2"><br></p>
+<p class="p1">Chief Complaint: Excessive daytime sleepiness, snoring</p>
+<p class="p2"><br></p>
+<p class="p1">History: 45 y/o male presents with witnessed apneas..."&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="sample-tab" class="tab-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p style="color: #666; margin-bottom: 15px;"&gt;Load a pre-filled sample patient note with complete documentation:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button class="btn btn-secondary" onclick="loadSampleNote()"&gt;📋 Load Complete Sample Note&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button class="btn btn-secondary" onclick="loadProblematicSample()"&gt;⚠️ Load Problematic Sample (Has Violations)&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn" onclick="analyzeDocument()" id="analyze-btn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>🔍 Analyze Against WISeR 2026 Standards</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="loading" class="loading" style="display: none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="spinner"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;Analyzing against WISeR 2026 standards...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p style="font-size: 12px; color: #666; margin-top: 10px;"&gt;Checking compliance, calculating denial probability, generating queries...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Results Panel --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2&gt;📊 Analysis Results&lt;/h2&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="no-results" style="text-align: center; padding: 60px 20px; color: #9ca3af;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;svg width="100" height="100" viewBox="0 0 100 100" style="margin-bottom: 20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;circle cx="50" cy="50" r="40" fill="none" stroke="#e5e7eb" stroke-width="3"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;path d="M 50 30 L 50 55" stroke="#d1d5db" stroke-width="3" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;circle cx="50" cy="70" r="3" fill="#d1d5db"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p style="font-size: 18px; margin-bottom: 10px; font-weight: bold;"&gt;No analysis yet&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;Upload or paste physician notes to begin WISeR 2026 compliance check&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="results" class="result-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Score Gauge --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="score-gauge"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="gauge-bg" viewBox="0 0 200 200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;circle cx="100" cy="100" r="80" fill="none" stroke="#e5e7eb" stroke-width="20"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;circle id="gauge-fill" cx="100" cy="100" r="80" fill="none" stroke="#10b981" stroke-width="20"</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>stroke-dasharray="502.4" stroke-dashoffset="502.4"</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>transform="rotate(-90 100 100)" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="score-display"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="score-number" id="score-number"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="score-label"&gt;Claim Strength&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div style="text-align: center; margin-bottom: 30px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="badge" id="risk-badge"&gt;LOW&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p style="margin-top: 10px; color: #666;" id="likelihood-text"&gt;Calculating...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Summary Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="summary-section" id="summary-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="summary-title"&gt;📋 Quick Summary&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="summary-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-label"&gt;Patient:&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-value" id="summary-patient"&gt;—&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="summary-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-label"&gt;AHI Score:&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-value" id="summary-ahi"&gt;—&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="summary-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-label"&gt;Revenue at Risk:&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-value" id="summary-revenue"&gt;—&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="summary-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-label"&gt;Recommendation:&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="summary-value" id="summary-action"&gt;—&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Violations --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 style="margin: 30px 0 15px; color: #1f2937;"&gt;⚠️ WISeR 2026 Compliance Issues&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="violation-list" id="violation-list"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Populated by JavaScript --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Physician Query --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="query-section" style="display: none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 style="margin: 30px 0 15px; color: #1f2937;"&gt;📝 Physician Query Form&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p style="color: #666; margin-bottom: 15px;"&gt;Auto-generated smart query form with checkboxes for rapid physician completion:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button class="btn" onclick="downloadQuery()" style="margin-top: 0; margin-bottom: 15px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>📥 Download Query Form (.txt)</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="query-form" id="query-form"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Store audits in memory</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let audits = [];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentAudit = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Complete sample note</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const sampleNote = `Patient: Jane Doe</p>
+<p class="p1">Date of Service: 01/20/2026</p>
+<p class="p1">Physician: Dr. Sarah Smith</p>
+<p class="p1">NPI: 9876543210</p>
+<p class="p2"><br></p>
+<p class="p1">Chief Complaint: Severe snoring and daytime sleepiness</p>
+<p class="p2"><br></p>
+<p class="p1">History of Present Illness:</p>
+<p class="p1">52-year-old female presents with witnessed apneas by husband, occurring multiple times per night for past 3 years. Patient reports excessive daytime somnolence, falls asleep during meetings. Non-restorative sleep despite 8 hours in bed. Morning headaches daily. Gasping and choking episodes witnessed by spouse.</p>
+<p class="p2"><br></p>
+<p class="p1">Past Medical History:</p>
+<p class="p1">- Hypertension (I10) - controlled on lisinopril</p>
+<p class="p1">- Type 2 Diabetes Mellitus (E11.9) - A1C 7.2%</p>
+<p class="p1">- Obesity - BMI 34</p>
+<p class="p1">- Hyperlipidemia</p>
+<p class="p2"><br></p>
+<p class="p1">Sleep Study Results (01/18/2026):</p>
+<p class="p1">Type III Home Sleep Test</p>
+<p class="p1">AHI: 38 events/hour</p>
+<p class="p1">RDI: 42 events/hour</p>
+<p class="p1">Oxygen nadir: 78%</p>
+<p class="p1">Study duration: 6.5 hours</p>
+<p class="p1">Mean oxygen saturation: 92%</p>
+<p class="p2"><br></p>
+<p class="p1">Physical Exam:</p>
+<p class="p1">BP 142/88, HR 76, BMI 34</p>
+<p class="p1">Mallampati Class III airway</p>
+<p class="p1">Neck circumference 17 inches</p>
+<p class="p1">No nasal obstruction</p>
+<p class="p2"><br></p>
+<p class="p1">Assessment: Severe Obstructive Sleep Apnea (G47.33)</p>
+<p class="p2"><br></p>
+<p class="p1">Plan:</p>
+<p class="p1">1. Initiate CPAP therapy - medically necessary</p>
+<p class="p1">2. Patient counseled on importance of nightly use for minimum 4 hours</p>
+<p class="p1">3. Patient expressed willingness to use CPAP and understands compliance requirements</p>
+<p class="p1">4. Follow-up in 30 days to assess adherence and symptom improvement</p>
+<p class="p1">5. Home environment assessed - patient has appropriate bedroom setup with electrical access</p>
+<p class="p1">6. Discussed cardiovascular risks of untreated OSA</p>
+<p class="p2"><br></p>
+<p class="p1">Patient demonstrates strong motivation to improve symptoms and reduce cardiovascular risk. Patient understands that CPAP use is essential for managing her hypertension and diabetes complications.</p>
+<p class="p2"><br></p>
+<p class="p1">Alternative therapies discussed:</p>
+<p class="p1">- Oral appliance not appropriate given severity (AHI &gt; 30)</p>
+<p class="p1">- Positional therapy insufficient for this patient</p>
+<p class="p1">- Weight loss recommended as adjunct therapy</p>
+<p class="p1">- Surgical options discussed but patient prefers CPAP as first-line</p>
+<p class="p2"><br></p>
+<p class="p1">Medical Necessity Statement:</p>
+<p class="p1">CPAP therapy is medically necessary to treat severe obstructive sleep apnea and reduce cardiovascular complications in this patient with hypertension and diabetes. Benefits of therapy significantly outweigh risks.</p>
+<p class="p2"><br></p>
+<p class="p1">Face-to-Face Encounter: Yes, conducted on 01/20/2026</p>
+<p class="p1">Previous conservative management: Weight loss counseling provided</p>
+<p class="p2"><br></p>
+<p class="p1">Signature: Dr. Sarah Smith, MD</p>
+<p class="p1">NPI: 9876543210</p>
+<p class="p1">Date: 01/20/2026`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Problematic sample (missing key elements)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const problematicSample = `Patient: Robert Johnson</p>
+<p class="p1">Date: 01/22/2026</p>
+<p class="p2"><br></p>
+<p class="p1">Patient complains of being tired and sleep problems.</p>
+<p class="p2"><br></p>
+<p class="p1">History: Patient has sleep issues.</p>
+<p class="p2"><br></p>
+<p class="p1">Assessment: Sleep disorder</p>
+<p class="p2"><br></p>
+<p class="p1">Plan: Try CPAP</p>
+<p class="p2"><br></p>
+<p class="p1">Dr. Williams`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Tab switching</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function switchTab(tab) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab').forEach(t =&gt; t.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-content').forEach(c =&gt; c.classList.remove('active'));</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>event.target.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(tab + '-tab').classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Load sample notes</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function loadSampleNote() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('physician-notes').value = sampleNote;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>switchTab('paste');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab')[0].click();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function loadProblematicSample() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('physician-notes').value = problematicSample;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>switchTab('paste');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab')[0].click();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Analyze document</p>
+<p class="p1"><span class="Apple-converted-space">        </span>async function analyzeDocument() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const text = document.getElementById('physician-notes').value.trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!text) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert('Please enter physician notes first');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Show loading</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('analyze-btn').disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('loading').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('no-results').style.display = 'none';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Simulate API delay for realism</p>
+<p class="p1"><span class="Apple-converted-space">            </span>await new Promise(resolve =&gt; setTimeout(resolve, 2000));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Parse document</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const result = parseDocument(text);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Store audit</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentAudit = result;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>audits.push(result);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Display results</p>
+<p class="p1"><span class="Apple-converted-space">            </span>displayResults(result);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update dashboard</p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateDashboard();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Hide loading</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('analyze-btn').disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('loading').style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Parse document (clinical logic)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function parseDocument(text) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const textLower = text.toLowerCase();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Extract basic info</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const patientName = extractPattern(text, /patient:?\s*([^\n]+)/i) || 'Unknown Patient';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const npi = extractPattern(text, /npi:?\s*(\d{10})/i);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dos = extractPattern(text, /date of service:?\s*([^\n]+)/i) || extractPattern(text, /date:?\s*([^\n]+)/i);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const ahi = extractPattern(text, /ahi:?\s*(\d+\.?\d*)/i);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Check for symptoms</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const symptoms = [];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const symptomKeywords = [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'snoring', 'apnea', 'apneas', 'daytime sleepiness', 'witnessed apnea',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'gasping', 'choking', 'non-restorative sleep', 'morning headache',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'fatigue', 'tired during day', 'falls asleep'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>symptomKeywords.forEach(keyword =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (textLower.includes(keyword)) symptoms.push(keyword);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Check for comorbidities</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const comorbidities = [];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const comorbidKeywords = ['hypertension', 'diabetes', 'heart disease', 'stroke', 'obesity', 'cardiovascular'];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>comorbidKeywords.forEach(keyword =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (textLower.includes(keyword)) comorbidities.push(keyword);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Check for key requirements</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hasF2F = textLower.includes('face-to-face') || textLower.includes('examined') ||<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                          </span>textLower.includes('office visit') || textLower.includes('in-person');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hasSleepStudy = textLower.includes('sleep study') || textLower.includes('polysomnography') ||<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                                 </span>textLower.includes('psg') || textLower.includes('hst') || textLower.includes('home sleep test');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hasMotivation = textLower.includes('motivated') || textLower.includes('willing') ||<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                                 </span>textLower.includes('agrees to use') || textLower.includes('expressed willingness');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hasHomeAssessment = textLower.includes('home environment') || textLower.includes('appropriate for cpap') ||</p>
+<p class="p1"><span class="Apple-converted-space">                                     </span>textLower.includes('bedroom setup') || textLower.includes('electrical access');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hasAlternatives = textLower.includes('oral appliance') || textLower.includes('alternative') ||<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                                   </span>textLower.includes('positional therapy') || textLower.includes('conservative management');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hasMedicalNecessity = textLower.includes('medical necessity') || textLower.includes('medically necessary');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Calculate AHI score</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const ahiValue = ahi ? parseFloat(ahi) : null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Determine violations</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const violations = [];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let denialProbability = 5; // Base 5%</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// CRITICAL VIOLATIONS</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!hasSleepStudy) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Missing Sleep Study',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'No polysomnography or home sleep test documented',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'critical',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 100,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'AUTOMATIC DENIAL - No diagnostic evidence',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Order sleep study immediately'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = 100;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (!ahiValue) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Missing AHI Score',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'Sleep study documented but AHI/RDI not specified',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'critical',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 95,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'LIKELY DENIAL - Cannot verify severity',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Request AHI score from sleep study report'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 95);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (ahiValue &lt; 5) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'AHI Below Threshold',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: `AHI ${ahiValue} is below Medicare minimum of 5 events/hour`,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'critical',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 100,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'AUTOMATIC DENIAL - Below coverage threshold',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Patient does not qualify for CPAP coverage'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = 100;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (ahiValue &gt;= 5 &amp;&amp; ahiValue &lt; 15 &amp;&amp; comorbidities.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'AHI 5-14 Without Comorbidities',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: `AHI ${ahiValue} requires documented comorbidities for coverage`,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'critical',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 95,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'AUTOMATIC DENIAL - Must document hypertension, heart disease, stroke, or diabetes',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Request physician document qualifying comorbid conditions'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 95);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!hasF2F) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Face-to-Face Encounter Missing',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'No documentation of in-person evaluation within 6 months',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'critical',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 98,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'AUTOMATIC DENIAL - Medicare requirement',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Confirm face-to-face visit occurred and document date'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 98);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!npi) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Missing Physician NPI',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'Ordering physician NPI not documented',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'high',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 70,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'CLAIM REJECTION - Cannot process without provider NPI',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Obtain 10-digit NPI from physician'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 70);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// WISeR 2026 SPECIFIC VIOLATIONS</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!hasMotivation) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Patient Motivation Not Documented (WISeR 2026)',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'No documentation of patient willingness to use therapy',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'moderate',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 45,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'MODERATE RISK - New WISeR 2026 requirement may trigger audit',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Request physician add statement about patient motivation and understanding of compliance'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 45);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!hasHomeAssessment) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Home Assessment Missing (WISeR 2026)',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'No documentation of appropriate home environment',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'moderate',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 35,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'LOW-MODERATE RISK - WISeR compliance monitoring concern',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Document home environment appropriateness for CPAP use'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 35);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!hasAlternatives) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'No Documentation of Conservative Management (WISeR 2026)',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'Alternative therapies not documented as considered',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'low',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 25,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'LOW RISK - But strengthens claim if documented',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Document why CPAP is appropriate vs. alternatives (oral appliance, positional therapy)'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 25);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (symptoms.length &lt; 2) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Insufficient Symptom Documentation',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'Less than 2 specific OSA symptoms documented',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'high',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 75,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'HIGH DENIAL RISK - Medical necessity unclear',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Request specific symptoms: snoring, witnessed apneas, daytime sleepiness, etc.'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 75);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!hasMedicalNecessity) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>category: 'Medical Necessity Statement Missing',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>description: 'No explicit statement that CPAP is medically necessary',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>severity: 'moderate',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>denialProbability: 40,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>impact: 'MODERATE RISK - Strengthens claim significantly',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>remediation: 'Request physician add medical necessity attestation'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability = Math.max(denialProbability, 40);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// PROTECTIVE FACTORS (reduce denial probability)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let protectiveFactor = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (ahiValue &gt;= 30) protectiveFactor += 15;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (symptoms.length &gt;= 4) protectiveFactor += 10;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (hasAlternatives) protectiveFactor += 12;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (hasMedicalNecessity) protectiveFactor += 7;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (comorbidities.length &gt;= 2) protectiveFactor += 10;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (hasMotivation) protectiveFactor += 8;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (hasHomeAssessment) protectiveFactor += 5;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>denialProbability = Math.max(0, denialProbability - protectiveFactor);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Calculate claim strength score</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const claimStrength = Math.round(100 - denialProbability);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Calculate revenue at risk</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const avgClaimValue = 2000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const revenueAtRisk = Math.round((denialProbability / 100) * avgClaimValue);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Determine risk level</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let riskLevel = 'MINIMAL';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (denialProbability &gt;= 90) riskLevel = 'CRITICAL';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>else if (denialProbability &gt;= 70) riskLevel = 'HIGH';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>else if (denialProbability &gt;= 40) riskLevel = 'MODERATE';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>else if (denialProbability &gt;= 10) riskLevel = 'LOW';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Determine recommendation</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let recommendation = 'SUBMIT CLAIM';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (denialProbability &gt;= 90) recommendation = 'DO NOT SUBMIT - Fix critical issues first';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>else if (denialProbability &gt;= 70) recommendation = 'HIGH RISK - Request physician clarification';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>else if (denialProbability &gt;= 40) recommendation = 'MODERATE RISK - Consider requesting updates';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Generate physician query if needed</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let physicianQuery = null;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (violations.length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>physicianQuery = generatePhysicianQuery(violations, patientName, dos);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>return {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>patientName,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>npi,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>dos,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>ahi: ahiValue,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>symptoms,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>comorbidities,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>claimStrength,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>denialProbability: Math.round(denialProbability),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>riskLevel,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>revenueAtRisk,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violations,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>physicianQuery,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>recommendation,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>timestamp: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Extract pattern helper</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function extractPattern(text, pattern) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const match = text.match(pattern);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return match ? match[1].trim() : null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Generate physician query</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function generatePhysicianQuery(violations, patientName, dos) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let query = `╔══════════════════════════════════════════════════════════════════╗</p>
+<p class="p1">║<span class="Apple-converted-space">          </span>SMART PHYSICIAN QUERY FORM - CPAP AUTHORIZATION <span class="Apple-converted-space">        </span>║</p>
+<p class="p1">║ <span class="Apple-converted-space">                  </span>CMS WISeR 2026 Compliant <span class="Apple-converted-space">                      </span>║</p>
+<p class="p1">╚══════════════════════════════════════════════════════════════════╝</p>
+<p class="p2"><br></p>
+<p class="p1">FAX TO: Ordering Physician</p>
+<p class="p1">FROM: DME Clinic</p>
+<p class="p2"><br></p>
+<p class="p1">DATE: ${new Date().toLocaleDateString()}</p>
+<p class="p1">RE: CPAP Prior Authorization - Additional Documentation Needed</p>
+<p class="p2"><br></p>
+<p class="p1">PATIENT: ${patientName}</p>
+<p class="p1">DATE OF SERVICE: ${dos || '[Date]'}</p>
+<p class="p2"><br></p>
+<p class="p1">⚠️<span class="Apple-converted-space">  </span>URGENT: Please complete and return within 48 hours to prevent claim delay</p>
+<p class="p2"><br></p>
+<p class="p1">═══════════════════════════════════════════════════════════════════</p>
+<p class="p2"><br></p>
+<p class="p1">DOCUMENTATION NEEDED TO MEET MEDICARE LCD L33718 &amp; WISeR 2026:</p>
+<p class="p2"><br></p>
+<p class="p1">`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>violations.forEach((v, i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const priority = v.severity === 'critical' ? '🔴 CRITICAL' :<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                               </span>v.severity === 'high' ? '🟠 HIGH PRIORITY' : '🟡 IMPORTANT';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>query += `</p>
+<p class="p1">┌─────────────────────────────────────────────────────────────────┐</p>
+<p class="p1">│ QUERY ${i + 1}: ${v.category.toUpperCase()}</p>
+<p class="p1">│ PRIORITY: ${priority}</p>
+<p class="p1">│ DENIAL RISK: ${v.denialProbability}%</p>
+<p class="p1">└─────────────────────────────────────────────────────────────────┘</p>
+<p class="p2"><br></p>
+<p class="p1">Issue: ${v.description}</p>
+<p class="p1">Impact: ${v.impact}</p>
+<p class="p1">Action Needed: ${v.remediation}</p>
+<p class="p2"><br></p>
+<p class="p1">☐ Please provide this information</p>
+<p class="p1">☐ Information attached separately</p>
+<p class="p1">☐ Not applicable - Reason: ___________________________</p>
+<p class="p2"><br></p>
+<p class="p1">───────────────────────────────────────────────────────────────────</p>
+<p class="p1">`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>query += `</p>
+<p class="p2"><br></p>
+<p class="p1">═══════════════════════════════════════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">                         </span>PHYSICIAN ATTESTATION</p>
+<p class="p1">═══════════════════════════════════════════════════════════════════</p>
+<p class="p2"><br></p>
+<p class="p1">I attest that the information provided above is true and accurate</p>
+<p class="p1">based on my examination and treatment of this patient. I understand</p>
+<p class="p1">this documentation supports Medicare coverage for CPAP therapy.</p>
+<p class="p2"><br></p>
+<p class="p1">☐ CPAP therapy is medically necessary for this patient</p>
+<p class="p1">☐ Patient demonstrates willingness and ability to use CPAP</p>
+<p class="p1">☐ I have discussed risks, benefits, and alternatives with patient</p>
+<p class="p2"><br></p>
+<p class="p1">Physician Signature: ___________________________<span class="Apple-converted-space">  </span>Date: __________</p>
+<p class="p2"><br></p>
+<p class="p1">Physician Name (Print): _____________________________________________</p>
+<p class="p2"><br></p>
+<p class="p1">NPI: ____________________<span class="Apple-converted-space">  </span>State License: _________________________</p>
+<p class="p2"><br></p>
+<p class="p1">Phone: __________________<span class="Apple-converted-space">  </span>Fax: ___________________________________</p>
+<p class="p2"><br></p>
+<p class="p1">═══════════════════════════════════════════════════════════════════</p>
+<p class="p2"><br></p>
+<p class="p1">RETURN VIA FAX OR SECURE EMAIL WITHIN 48 HOURS</p>
+<p class="p2"><br></p>
+<p class="p1">This query complies with AHIMA physician query standards and does</p>
+<p class="p1">not contain leading questions. Documentation based on CMS WISeR 2026</p>
+<p class="p1">requirements for appropriate use of medical equipment.</p>
+<p class="p2"><br></p>
+<p class="p1">Generated by CPAP Prior Authorization Auditor v2.0</p>
+<p class="p1">Form ID: ${Date.now()}</p>
+<p class="p1">`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>return query;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Display results</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function displayResults(result) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('results').classList.add('show');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update score gauge</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const score = result.claimStrength;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const circumference = 502.4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const offset = circumference - (score / 100) * circumference;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const gaugeFill = document.getElementById('gauge-fill');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gaugeFill.style.strokeDashoffset = offset;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gaugeFill.style.transition = 'stroke-dashoffset 1s ease-out';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('score-number').textContent = score;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update gauge color</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const gaugeColor = score &gt;= 85 ? '#10b981' : score &gt;= 70 ? '#f59e0b' : '#ef4444';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gaugeFill.setAttribute('stroke', gaugeColor);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update risk badge</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const badge = document.getElementById('risk-badge');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>badge.textContent = result.riskLevel;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>badge.className = 'badge ' + result.riskLevel.toLowerCase();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update likelihood</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const likelihood = score &gt;= 85 ? 'High Approval Likelihood (90-100%)' :<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                              </span>score &gt;= 70 ? 'Moderate Approval Likelihood (70-85%)' :<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                              </span>'Low Approval Likelihood (&lt;70%)';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('likelihood-text').textContent = likelihood;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update summary</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('summary-patient').textContent = result.patientName;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('summary-ahi').textContent = result.ahi ? `${result.ahi} events/hr` : 'Not documented';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('summary-revenue').textContent = `$${result.revenueAtRisk.toLocaleString()}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('summary-action').textContent = result.recommendation;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Display violations</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const violationList = document.getElementById('violation-list');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>violationList.innerHTML = '';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (result.violations.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>violationList.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="violation-item success"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="violation-title"&gt;✅ No WISeR 2026 Violations Detected&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="violation-description"&gt;All Medicare LCD requirements met! This claim is ready for submission.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="margin-top: 10px; color: #166534;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;strong&gt;Documented:&lt;/strong&gt; ${result.symptoms.length} symptoms, ${result.comorbidities.length} comorbidities, AHI ${result.ahi || 'N/A'}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>result.violations.forEach(v =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const icon = v.severity === 'critical' ? '🔴' : v.severity === 'high' ? '🟠' : '🟡';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const item = document.createElement('li');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>item.className = 'violation-item ' + (v.severity === 'critical' ? '' : 'warning');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>item.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="violation-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${icon} ${v.category}</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="badge ${v.severity}"&gt;${v.denialProbability}% Denial Risk&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="violation-description"&gt;${v.description}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="violation-impact"&gt;${v.impact}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style="margin-top: 10px; font-size: 13px; color: #1f2937;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;strong&gt;Action Required:&lt;/strong&gt; ${v.remediation}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>violationList.appendChild(item);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Display physician query</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (result.physicianQuery) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('query-section').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('query-form').textContent = result.physicianQuery;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('query-section').style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Update dashboard</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function updateDashboard() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (audits.length === 0) return;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalRevenue = audits.reduce((sum, a) =&gt; sum + a.revenueAtRisk, 0);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const avgDenial = audits.reduce((sum, a) =&gt; sum + a.denialProbability, 0) / audits.length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const avgScore = audits.reduce((sum, a) =&gt; sum + a.claimStrength, 0) / audits.length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalViolations = audits.reduce((sum, a) =&gt; sum + a.violations.length, 0);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('revenue-at-risk').textContent = '$' + totalRevenue.toLocaleString();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('violations-count').textContent = totalViolations + ' violation' + (totalViolations !== 1 ? 's' : '') + ' detected';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('avg-denial').textContent = Math.round(avgDenial) + '%';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('total-audits').textContent = audits.length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('avg-score').textContent = Math.round(avgScore);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Download query</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function downloadQuery() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!currentAudit || !currentAudit.physicianQuery) return;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const blob = new Blob([currentAudit.physicianQuery], { type: 'text/plain' });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const url = URL.createObjectURL(blob);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const a = document.createElement('a');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>a.href = url;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const filename = `physician_query_${currentAudit.patientName.replace(/\s+/g, '_')}_${new Date().toISOString().split('T')[0]}.txt`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>a.download = filename;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(a);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>a.click();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.removeChild(a);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>URL.revokeObjectURL(url);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
